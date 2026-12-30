@@ -2,7 +2,3 @@ __pycache__/
 .pytest_cache/
 .venv/
 .*.tmp
-
-# Os áudios e os tempos das lições ainda não ficam neste repositório.
-*.ogg
-*.timing.json

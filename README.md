@@ -24,8 +24,13 @@ content/lessons/the-lost-key/
 
 As frases têm os mesmos ids (`s1`, `s2`...) em todos os idiomas. As posições contam como UTF-16.
 
-Os áudios (`<voz>.ogg`) e os tempos das palavras (`<voz>.timing.json`) vão ao lado de `text.json`, mas ainda não estão neste
-repositório. `build_index.py` só lista as lições com o áudio de todas as vozes em todos os idiomas delas.
+Os áudios (`<voz>.ogg`) e os tempos das palavras (`<voz>.timing.json`) vão ao lado de `text.json` e entram por lição, quando
+todos os dela estão prontos. Só troque um áudio se o texto dele mudar: o histórico guarda todas as versões.
+
+## Publicar
+
+O app lê a branch `publicado`, com `manifest.json` e `index/`. Depois do push da `main`, rode `tools/publish_index.sh`. O índice só
+lista as lições com o áudio de todas as vozes em todos os idiomas delas.
 
 ## Conferir
 
