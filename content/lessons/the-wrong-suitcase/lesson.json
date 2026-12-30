@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 1,
+  "id": "the-wrong-suitcase",
+  "type": "conversation",
+  "level": "A2",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "olivia",
+      "name": "Olivia",
+      "voice": "clara"
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "voice": "daniel"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s11"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s12",
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s15",
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s18"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s19",
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s22",
+        "s23"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s24",
+        "s25"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s26",
+        "s27"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s28"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s29",
+        "s30",
+        "s31",
+        "s32",
+        "s33"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s34",
+        "s35",
+        "s36"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s37",
+        "s38"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s39",
+        "s40"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s41"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s42",
+        "s43"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s44",
+        "s45"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s46",
+        "s47"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s48"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s49",
+        "s50",
+        "s51"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s52"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s53",
+        "s54"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s55",
+        "s56"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s57",
+        "s58"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s59",
+        "s60"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s61"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s62",
+        "s63"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s64",
+        "s65",
+        "s66"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s67"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s68"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s69",
+        "s70",
+        "s71"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s72",
+        "s73"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s74",
+        "s75"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s76"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s77"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s78"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s79"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s80",
+        "s81",
+        "s82",
+        "s83",
+        "s84",
+        "s85",
+        "s86"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s87"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s88",
+        "s89",
+        "s90"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s91"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s92",
+        "s93",
+        "s94"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s95"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s96",
+        "s97",
+        "s98",
+        "s99"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s100"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s101",
+        "s102",
+        "s103",
+        "s104",
+        "s105"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s106",
+        "s107",
+        "s108"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s109"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s110",
+        "s111"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s112"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s113",
+        "s114"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s115"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s116",
+        "s117"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s118",
+        "s119",
+        "s120"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s121",
+        "s122"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s123",
+        "s124"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s125"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s126",
+        "s127",
+        "s128"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s129"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s130",
+        "s131",
+        "s132"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s133"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s134",
+        "s135",
+        "s136"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s137"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s138",
+        "s139",
+        "s140",
+        "s141"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s142"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s143"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s144",
+        "s145"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s146",
+        "s147"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s148"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s149",
+        "s150",
+        "s151"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s152",
+        "s153"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s154",
+        "s155"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s156"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s157"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s158"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s159",
+        "s160"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s161"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s162",
+        "s163"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s164",
+        "s165",
+        "s166"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s167",
+        "s168",
+        "s169",
+        "s170",
+        "s171",
+        "s172",
+        "s173"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s174"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s175",
+        "s176"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s177",
+        "s178",
+        "s179"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s180",
+        "s181",
+        "s182",
+        "s183"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s184"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s185",
+        "s186"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s187"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s188",
+        "s189"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s190",
+        "s191",
+        "s192"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s193",
+        "s194",
+        "s195"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s196",
+        "s197"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s198",
+        "s199"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s200"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s201",
+        "s202",
+        "s203",
+        "s204"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s205"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s206",
+        "s207",
+        "s208"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s209",
+        "s210"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s211",
+        "s212",
+        "s213"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s214"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s215",
+        "s216",
+        "s217"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s218",
+        "s219"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s220"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s221"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s222",
+        "s223"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s224",
+        "s225",
+        "s226"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s227",
+        "s228",
+        "s229"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s230",
+        "s231"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s232",
+        "s233"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s234",
+        "s235",
+        "s236"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s237"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s238",
+        "s239"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s240"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s241"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s242"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s243",
+        "s244"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s245"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s246",
+        "s247"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s248"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s249",
+        "s250"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s251",
+        "s252"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s253",
+        "s254"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s255",
+        "s256"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s257"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s258",
+        "s259"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s260",
+        "s261",
+        "s262"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s263"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s264",
+        "s265"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s266",
+        "s267"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s268",
+        "s269"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s270",
+        "s271"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s272",
+        "s273",
+        "s274"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s275",
+        "s276"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s277",
+        "s278",
+        "s279"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s280",
+        "s281",
+        "s282"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s283"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s284",
+        "s285"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s286",
+        "s287"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s288"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s289",
+        "s290"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s291",
+        "s292"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s293"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s294"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s295",
+        "s296"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s297"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s298",
+        "s299"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s300",
+        "s301"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s302",
+        "s303",
+        "s304"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s305"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s306"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s307"
+      ]
+    },
+    {
+      "speaker": "david",
+      "segments": [
+        "s308",
+        "s309",
+        "s310"
+      ]
+    },
+    {
+      "speaker": "olivia",
+      "segments": [
+        "s311",
+        "s312"
+      ]
+    }
+  ],
+  "vocab": [
+    "suitcase",
+    "ticket",
+    "scratch",
+    "colleague",
+    "cheese",
+    "feather",
+    "traffic",
+    "assistant"
+  ]
+}

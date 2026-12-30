@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "locale": "en-US",
+  "title": "At the Café",
+  "segments": {
+    "s1": "Hi, Julia! Can I sit here?",
+    "s2": "Of course.",
+    "s3": "The coffee here is excellent.",
+    "s4": "Then I'll have a large one.",
+    "s5": "Are you hungry too?",
+    "s6": "Yes, I want a piece of cake."
+  },
+  "vocab": {
+    "coffee": {
+      "segment": "s3",
+      "start": 4,
+      "end": 10,
+      "term": "coffee"
+    },
+    "cake": {
+      "segment": "s6",
+      "start": 23,
+      "end": 27,
+      "term": "cake"
+    }
+  }
+}

@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "id": "planning-the-big-trip",
+  "type": "conversation",
+  "level": "A2",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "lucy",
+      "name": "Lucy",
+      "voice": "clara"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "voice": "daniel"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s8",
+        "s9"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s12"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s13",
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s16"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s19"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s20"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s21"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s22"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s23"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s24"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s25"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s26"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s27"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s28",
+        "s29"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s30",
+        "s31"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s32",
+        "s33"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s34"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s35"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s36"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s37",
+        "s38"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s39",
+        "s40",
+        "s41"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s42",
+        "s43",
+        "s44",
+        "s45"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s46",
+        "s47"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s48",
+        "s49"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s50",
+        "s51"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s52"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s53",
+        "s54"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s55"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s56"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s57"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s58"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s59",
+        "s60"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s61",
+        "s62"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s63"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s64",
+        "s65"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s66",
+        "s67"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s68"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s69"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s70"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s71",
+        "s72"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s73"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s74"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s75"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s76",
+        "s77",
+        "s78"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s79"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s80",
+        "s81"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s82"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s83",
+        "s84"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s85"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s86"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s87",
+        "s88"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s89",
+        "s90"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s91"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s92",
+        "s93"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s94",
+        "s95"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s96",
+        "s97",
+        "s98"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s99",
+        "s100"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s101"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s102",
+        "s103"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s104"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s105",
+        "s106",
+        "s107"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s108"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s109"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s110",
+        "s111",
+        "s112",
+        "s113"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s114"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s115",
+        "s116"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s117",
+        "s118"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s119",
+        "s120"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s121"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s122",
+        "s123"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s124"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s125"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s126",
+        "s127"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s128"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s129"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s130",
+        "s131"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s132",
+        "s133"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s134",
+        "s135",
+        "s136",
+        "s137"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s138",
+        "s139"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s140",
+        "s141"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s142"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s143",
+        "s144"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s145"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s146"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s147"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s148"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s149"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s150",
+        "s151",
+        "s152"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s153"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s154",
+        "s155"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s156"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s157"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s158",
+        "s159"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s160"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s161"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s162"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s163"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s164"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s165",
+        "s166"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s167",
+        "s168"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s169",
+        "s170"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s171"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s172",
+        "s173"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s174"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s175",
+        "s176"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s177"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s178"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s179",
+        "s180",
+        "s181",
+        "s182"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s183",
+        "s184"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s185",
+        "s186"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s187",
+        "s188"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s189",
+        "s190"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s191"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s192"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s193"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s194"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s195"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s196"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s197"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s198"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s199"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s200",
+        "s201"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s202"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s203",
+        "s204"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s205"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s206"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s207"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s208"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s209"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s210",
+        "s211"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s212",
+        "s213"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s214"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s215"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s216"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s217"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s218"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s219",
+        "s220"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s221",
+        "s222"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s223"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s224",
+        "s225"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s226",
+        "s227",
+        "s228"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s229"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s230"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s231"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s232"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s233"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s234"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s235"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s236",
+        "s237"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s238"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s239",
+        "s240",
+        "s241"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s242",
+        "s243",
+        "s244"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s245",
+        "s246"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s247"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s248"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s249"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s250"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s251"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s252",
+        "s253",
+        "s254"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s255",
+        "s256",
+        "s257"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s258"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s259"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s260"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s261",
+        "s262"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s263",
+        "s264",
+        "s265",
+        "s266"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s267"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s268"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s269",
+        "s270"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s271"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s272"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s273"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s274",
+        "s275"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s276",
+        "s277"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s278",
+        "s279"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s280",
+        "s281",
+        "s282"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s283",
+        "s284",
+        "s285",
+        "s286"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s287"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s288"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s289",
+        "s290",
+        "s291"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s292"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s293"
+      ]
+    },
+    {
+      "speaker": "lucy",
+      "segments": [
+        "s294",
+        "s295",
+        "s296"
+      ]
+    },
+    {
+      "speaker": "mark",
+      "segments": [
+        "s297",
+        "s298"
+      ]
+    }
+  ],
+  "vocab": [
+    "vacation",
+    "cream",
+    "flight",
+    "tram",
+    "hiking",
+    "luggage",
+    "weather",
+    "castle"
+  ]
+}

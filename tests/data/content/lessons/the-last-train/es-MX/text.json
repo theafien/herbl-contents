@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-MX",
+  "title": "El último tren",
+  "segments": {
+    "s1": "Marta llega a la estación a las diez.",
+    "s2": "El andén está vacío y tranquilo.",
+    "s3": "Solo un anciano espera con una maleta azul.",
+    "s4": "—¿Es este el último tren? —pregunta ella.",
+    "s5": "El hombre sonríe y mira el reloj.",
+    "s6": "—El último tren salió hace una hora."
+  },
+  "vocab": {
+    "suitcase": {
+      "segment": "s3",
+      "start": 31,
+      "end": 37,
+      "term": "maleta"
+    },
+    "platform": {
+      "segment": "s2",
+      "start": 3,
+      "end": 8,
+      "term": "andén"
+    },
+    "clock": {
+      "segment": "s5",
+      "start": 27,
+      "end": 32,
+      "term": "reloj"
+    }
+  }
+}

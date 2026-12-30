@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "title": "No café",
+  "segments": {
+    "s1": "Oi, Julia! Posso me sentar aqui?",
+    "s2": "Claro.",
+    "s3": "O café daqui é excelente.",
+    "s4": "Então vou querer um grande.",
+    "s5": "Você também está com fome?",
+    "s6": "Sim, quero um pedaço de bolo."
+  },
+  "vocab": {
+    "coffee": {
+      "segment": "s3",
+      "start": 2,
+      "end": 6,
+      "term": "café"
+    },
+    "cake": {
+      "segment": "s6",
+      "start": 24,
+      "end": 28,
+      "term": "bolo"
+    }
+  }
+}

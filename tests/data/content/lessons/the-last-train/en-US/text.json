@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "locale": "en-US",
+  "title": "The Last Train",
+  "segments": {
+    "s1": "Marta arrives at the station at ten o'clock.",
+    "s2": "The platform is empty and quiet.",
+    "s3": "Only an old man is waiting with a blue suitcase.",
+    "s4": "“Is this the last train?” she asks.",
+    "s5": "The man smiles and looks at the clock.",
+    "s6": "“The last train left an hour ago.”"
+  },
+  "vocab": {
+    "suitcase": {
+      "segment": "s3",
+      "start": 39,
+      "end": 47,
+      "term": "suitcase"
+    },
+    "platform": {
+      "segment": "s2",
+      "start": 4,
+      "end": 12,
+      "term": "platform"
+    },
+    "clock": {
+      "segment": "s5",
+      "start": 32,
+      "end": 37,
+      "term": "clock"
+    }
+  }
+}

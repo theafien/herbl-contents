@@ -1,0 +1,1651 @@
+{
+  "schemaVersion": 1,
+  "id": "saturday-at-the-market",
+  "type": "conversation",
+  "level": "A1",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "ben",
+      "name": "Ben",
+      "voice": "daniel"
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "voice": "clara"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "ben",
+      "segments": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s8"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s11"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s12"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s13",
+        "s14",
+        "s15"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s18",
+        "s19"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s22",
+        "s23"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s24",
+        "s25"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s26"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s27"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s28",
+        "s29"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s30"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s31",
+        "s32"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s33",
+        "s34"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s35",
+        "s36"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s37"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s38",
+        "s39"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s40",
+        "s41"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s42",
+        "s43"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s44"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s45",
+        "s46"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s47",
+        "s48"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s49",
+        "s50"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s51",
+        "s52"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s53",
+        "s54"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s55"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s56",
+        "s57"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s58"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s59",
+        "s60"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s61",
+        "s62"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s63"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s64",
+        "s65"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s66",
+        "s67"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s68",
+        "s69"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s70"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s71",
+        "s72"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s73"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s74"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s75",
+        "s76"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s77"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s78",
+        "s79",
+        "s80"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s81"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s82",
+        "s83"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s84",
+        "s85"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s86"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s87"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s88"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s89"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s90"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s91"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s92"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s93",
+        "s94"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s95",
+        "s96"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s97",
+        "s98",
+        "s99"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s100"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s101"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s102",
+        "s103"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s104"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s105",
+        "s106"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s107",
+        "s108"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s109"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s110",
+        "s111",
+        "s112"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s113"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s114"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s115",
+        "s116"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s117",
+        "s118",
+        "s119"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s120"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s121",
+        "s122"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s123"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s124"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s125"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s126"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s127"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s128",
+        "s129"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s130"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s131"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s132"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s133"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s134",
+        "s135",
+        "s136"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s137",
+        "s138"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s139"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s140",
+        "s141"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s142"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s143"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s144"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s145",
+        "s146"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s147"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s148",
+        "s149"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s150"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s151"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s152",
+        "s153"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s154",
+        "s155"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s156"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s157",
+        "s158"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s159"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s160"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s161"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s162",
+        "s163"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s164"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s165"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s166",
+        "s167",
+        "s168"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s169",
+        "s170"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s171",
+        "s172"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s173"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s174",
+        "s175"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s176"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s177"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s178",
+        "s179"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s180",
+        "s181"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s182"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s183",
+        "s184"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s185",
+        "s186"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s187"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s188"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s189"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s190"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s191"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s192",
+        "s193"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s194",
+        "s195"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s196"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s197"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s198",
+        "s199",
+        "s200"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s201"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s202"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s203"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s204",
+        "s205"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s206",
+        "s207"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s208",
+        "s209"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s210"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s211",
+        "s212"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s213"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s214"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s215"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s216",
+        "s217"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s218",
+        "s219"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s220",
+        "s221"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s222"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s223"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s224",
+        "s225"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s226"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s227",
+        "s228"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s229"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s230"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s231",
+        "s232"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s233",
+        "s234"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s235",
+        "s236"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s237"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s238"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s239"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s240",
+        "s241",
+        "s242"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s243"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s244",
+        "s245",
+        "s246"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s247"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s248"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s249"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s250"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s251"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s252",
+        "s253"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s254"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s255",
+        "s256"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s257"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s258"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s259",
+        "s260"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s261",
+        "s262"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s263"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s264",
+        "s265"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s266"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s267"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s268"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s269",
+        "s270",
+        "s271"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s272"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s273"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s274",
+        "s275",
+        "s276"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s277",
+        "s278",
+        "s279"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s280",
+        "s281"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s282"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s283",
+        "s284"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s285",
+        "s286"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s287",
+        "s288"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s289"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s290"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s291",
+        "s292"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s293",
+        "s294"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s295",
+        "s296"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s297"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s298",
+        "s299"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s300"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s301"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s302",
+        "s303"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s304",
+        "s305"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s306",
+        "s307",
+        "s308"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s309",
+        "s310"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s311"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s312"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s313"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s314",
+        "s315"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s316"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s317",
+        "s318"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s319"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s320",
+        "s321"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s322"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s323",
+        "s324"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s325",
+        "s326"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s327",
+        "s328"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s329"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s330"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s331"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s332"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s333",
+        "s334"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s335",
+        "s336",
+        "s337"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s338"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s339",
+        "s340"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s341",
+        "s342"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s343",
+        "s344"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s345"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s346"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s347",
+        "s348"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s349"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s350"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s351",
+        "s352"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s353",
+        "s354"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s355",
+        "s356"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s357",
+        "s358"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s359"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s360"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s361",
+        "s362"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s363"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s364"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s365"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s366",
+        "s367"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s368"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s369",
+        "s370"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s371",
+        "s372"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s373"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s374"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s375"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s376"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s377",
+        "s378"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s379"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s380",
+        "s381"
+      ]
+    },
+    {
+      "speaker": "anna",
+      "segments": [
+        "s382",
+        "s383"
+      ]
+    },
+    {
+      "speaker": "ben",
+      "segments": [
+        "s384",
+        "s385"
+      ]
+    }
+  ],
+  "vocab": [
+    "stall",
+    "price",
+    "heavy",
+    "recipe",
+    "toast",
+    "shoulder",
+    "change",
+    "flour"
+  ]
+}

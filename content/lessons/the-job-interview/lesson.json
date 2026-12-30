@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "id": "the-job-interview",
+  "type": "conversation",
+  "level": "B1",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "helen",
+      "name": "Helen",
+      "voice": "clara"
+    },
+    {
+      "id": "thomas",
+      "name": "Thomas",
+      "voice": "daniel"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "helen",
+      "segments": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s8",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s13",
+        "s14"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s15",
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s18",
+        "s19"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s20",
+        "s21",
+        "s22",
+        "s23"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s24",
+        "s25"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s26",
+        "s27",
+        "s28"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s29",
+        "s30"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s31"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s32",
+        "s33",
+        "s34"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s35"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s36",
+        "s37",
+        "s38"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s39",
+        "s40"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s41",
+        "s42",
+        "s43",
+        "s44"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s45"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s46",
+        "s47",
+        "s48",
+        "s49",
+        "s50"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s51"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s52",
+        "s53"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s54"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s55",
+        "s56",
+        "s57"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s58"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s59"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s60",
+        "s61",
+        "s62"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s63",
+        "s64"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s65"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s66",
+        "s67",
+        "s68"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s69",
+        "s70",
+        "s71",
+        "s72"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s73"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s74",
+        "s75"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s76"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s77",
+        "s78"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s79",
+        "s80",
+        "s81"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s82"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s83",
+        "s84",
+        "s85",
+        "s86"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s87",
+        "s88"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s89",
+        "s90",
+        "s91"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s92"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s93",
+        "s94"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s95"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s96"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s97"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s98",
+        "s99",
+        "s100"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s101"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s102"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s103"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s104",
+        "s105",
+        "s106",
+        "s107"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s108"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s109",
+        "s110",
+        "s111",
+        "s112"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s113"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s114",
+        "s115"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s116",
+        "s117",
+        "s118"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s119",
+        "s120"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s121",
+        "s122"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s123"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s124"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s125",
+        "s126",
+        "s127",
+        "s128"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s129",
+        "s130"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s131"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s132",
+        "s133"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s134",
+        "s135",
+        "s136",
+        "s137"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s138",
+        "s139",
+        "s140"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s141",
+        "s142",
+        "s143"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s144"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s145",
+        "s146",
+        "s147"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s148"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s149",
+        "s150",
+        "s151"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s152"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s153",
+        "s154",
+        "s155"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s156",
+        "s157"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s158",
+        "s159"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s160"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s161",
+        "s162",
+        "s163",
+        "s164"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s165"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s166",
+        "s167"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s168"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s169"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s170",
+        "s171",
+        "s172",
+        "s173"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s174",
+        "s175"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s176"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s177"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s178"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s179",
+        "s180",
+        "s181",
+        "s182"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s183"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s184",
+        "s185"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s186",
+        "s187"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s188",
+        "s189"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s190",
+        "s191",
+        "s192",
+        "s193"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s194"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s195",
+        "s196",
+        "s197"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s198"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s199",
+        "s200"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s201"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s202",
+        "s203"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s204",
+        "s205"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s206",
+        "s207",
+        "s208"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s209",
+        "s210"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s211",
+        "s212",
+        "s213"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s214",
+        "s215",
+        "s216"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s217"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s218",
+        "s219"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s220",
+        "s221"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s222",
+        "s223"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s224"
+      ]
+    },
+    {
+      "speaker": "thomas",
+      "segments": [
+        "s225",
+        "s226",
+        "s227"
+      ]
+    },
+    {
+      "speaker": "helen",
+      "segments": [
+        "s228",
+        "s229",
+        "s230"
+      ]
+    }
+  ],
+  "vocab": [
+    "application",
+    "position",
+    "weakness",
+    "fault",
+    "knowledge",
+    "staff",
+    "salary"
+  ]
+}

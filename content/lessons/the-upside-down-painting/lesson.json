@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 1,
+  "id": "the-upside-down-painting",
+  "type": "conversation",
+  "level": "C1",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "ingrid",
+      "name": "Ingrid",
+      "voice": "clara"
+    },
+    {
+      "id": "samuel",
+      "name": "Samuel",
+      "voice": "daniel"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s8",
+        "s9"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s10"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s11",
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s14"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s15",
+        "s16"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s19",
+        "s20"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s21",
+        "s22"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s23",
+        "s24"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s25",
+        "s26",
+        "s27"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s28",
+        "s29",
+        "s30"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s31",
+        "s32"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s33",
+        "s34"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s35",
+        "s36"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s37",
+        "s38",
+        "s39"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s40"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s41",
+        "s42"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s43"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s44",
+        "s45",
+        "s46",
+        "s47"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s48"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s49"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s50"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s51",
+        "s52",
+        "s53"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s54",
+        "s55"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s56"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s57"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s58",
+        "s59",
+        "s60",
+        "s61"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s62"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s63"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s64",
+        "s65",
+        "s66"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s67",
+        "s68"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s69"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s70",
+        "s71",
+        "s72"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s73"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s74",
+        "s75"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s76",
+        "s77",
+        "s78"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s79",
+        "s80"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s81"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s82",
+        "s83"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s84"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s85",
+        "s86"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s87",
+        "s88"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s89"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s90",
+        "s91"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s92",
+        "s93"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s94",
+        "s95"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s96",
+        "s97"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s98"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s99",
+        "s100"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s101",
+        "s102",
+        "s103"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s104"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s105",
+        "s106"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s107"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s108",
+        "s109"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s110",
+        "s111"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s112"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s113",
+        "s114",
+        "s115"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s116",
+        "s117"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s118",
+        "s119",
+        "s120"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s121"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s122",
+        "s123",
+        "s124"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s125"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s126",
+        "s127",
+        "s128",
+        "s129",
+        "s130"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s131"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s132"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s133"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s134"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s135",
+        "s136",
+        "s137"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s138",
+        "s139"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s140",
+        "s141"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s142"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s143"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s144"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s145",
+        "s146",
+        "s147"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s148"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s149",
+        "s150",
+        "s151"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s152"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s153",
+        "s154",
+        "s155"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s156",
+        "s157"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s158",
+        "s159",
+        "s160"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s161"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s162",
+        "s163"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s164"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s165",
+        "s166",
+        "s167"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s168"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s169"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s170"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s171",
+        "s172",
+        "s173"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s174",
+        "s175"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s176",
+        "s177"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s178"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s179",
+        "s180"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s181"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s182",
+        "s183",
+        "s184",
+        "s185",
+        "s186",
+        "s187"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s188"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s189"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s190",
+        "s191"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s192",
+        "s193",
+        "s194"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s195"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s196",
+        "s197"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s198",
+        "s199"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s200",
+        "s201"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s202"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s203",
+        "s204",
+        "s205"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s206"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s207",
+        "s208",
+        "s209",
+        "s210"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s211",
+        "s212"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s213"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s214"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s215"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s216",
+        "s217",
+        "s218",
+        "s219"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s220",
+        "s221"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s222",
+        "s223"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s224"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s225",
+        "s226"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s227"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s228",
+        "s229"
+      ]
+    },
+    {
+      "speaker": "ingrid",
+      "segments": [
+        "s230"
+      ]
+    },
+    {
+      "speaker": "samuel",
+      "segments": [
+        "s231",
+        "s232"
+      ]
+    }
+  ],
+  "vocab": [
+    "scholar",
+    "condescending",
+    "confidence",
+    "ignorant",
+    "outwit",
+    "brilliant"
+  ]
+}

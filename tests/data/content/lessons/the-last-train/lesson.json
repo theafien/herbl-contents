@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "the-last-train",
+  "type": "story",
+  "level": "A1",
+  "cover": "cover.webp",
+  "blocks": [
+    {
+      "segments": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "segments": [
+        "s4",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "vocab": [
+    "suitcase",
+    "platform",
+    "clock"
+  ]
+}

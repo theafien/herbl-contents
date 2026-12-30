@@ -1,0 +1,989 @@
+{
+  "schemaVersion": 1,
+  "id": "the-house-in-the-valley",
+  "type": "conversation",
+  "level": "B2",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "rachel",
+      "name": "Rachel",
+      "voice": "clara"
+    },
+    {
+      "id": "martin",
+      "name": "Martin",
+      "voice": "daniel"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s8"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s9"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s10",
+        "s11"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s12"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s13"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s14"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s15",
+        "s16",
+        "s17"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s18",
+        "s19"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s20",
+        "s21"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s22"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s23",
+        "s24"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s25",
+        "s26",
+        "s27",
+        "s28"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s29",
+        "s30",
+        "s31",
+        "s32"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s33"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s34",
+        "s35",
+        "s36"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s37",
+        "s38"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s39",
+        "s40",
+        "s41",
+        "s42"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s43",
+        "s44",
+        "s45"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s46",
+        "s47"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s48"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s49"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s50"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s51"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s52",
+        "s53",
+        "s54",
+        "s55"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s56",
+        "s57",
+        "s58"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s59",
+        "s60"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s61",
+        "s62",
+        "s63"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s64"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s65",
+        "s66"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s67"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s68"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s69",
+        "s70"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s71",
+        "s72"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s73"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s74",
+        "s75"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s76",
+        "s77",
+        "s78",
+        "s79"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s80"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s81",
+        "s82"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s83"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s84"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s85",
+        "s86"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s87",
+        "s88",
+        "s89"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s90",
+        "s91"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s92"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s93",
+        "s94"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s95"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s96",
+        "s97"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s98"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s99"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s100",
+        "s101"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s102"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s103"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s104"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s105"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s106"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s107"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s108",
+        "s109",
+        "s110",
+        "s111"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s112",
+        "s113"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s114"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s115",
+        "s116"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s117",
+        "s118"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s119"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s120",
+        "s121",
+        "s122",
+        "s123"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s124"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s125"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s126"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s127"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s128",
+        "s129"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s130"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s131",
+        "s132"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s133"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s134"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s135",
+        "s136"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s137",
+        "s138"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s139",
+        "s140"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s141",
+        "s142"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s143"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s144",
+        "s145",
+        "s146",
+        "s147"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s148"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s149",
+        "s150"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s151"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s152",
+        "s153",
+        "s154"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s155",
+        "s156"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s157"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s158"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s159",
+        "s160"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s161",
+        "s162"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s163",
+        "s164",
+        "s165"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s166"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s167",
+        "s168",
+        "s169"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s170",
+        "s171"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s172"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s173",
+        "s174"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s175"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s176",
+        "s177",
+        "s178",
+        "s179"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s180"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s181",
+        "s182",
+        "s183"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s184"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s185"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s186"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s187"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s188",
+        "s189",
+        "s190",
+        "s191"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s192"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s193",
+        "s194",
+        "s195"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s196"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s197"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s198",
+        "s199"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s200"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s201",
+        "s202"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s203"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s204"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s205",
+        "s206",
+        "s207",
+        "s208",
+        "s209"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s210"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s211",
+        "s212",
+        "s213",
+        "s214"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s215"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s216",
+        "s217",
+        "s218",
+        "s219"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s220"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s221",
+        "s222"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s223"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s224"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s225",
+        "s226"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s227"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s228"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s229",
+        "s230"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s231"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s232",
+        "s233",
+        "s234",
+        "s235"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s236"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s237"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s238"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s239",
+        "s240"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s241",
+        "s242"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s243",
+        "s244"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s245",
+        "s246"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s247"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s248"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s249",
+        "s250"
+      ]
+    },
+    {
+      "speaker": "martin",
+      "segments": [
+        "s251"
+      ]
+    },
+    {
+      "speaker": "rachel",
+      "segments": [
+        "s252",
+        "s253"
+      ]
+    }
+  ],
+  "vocab": [
+    "desperate",
+    "research",
+    "roof",
+    "mortgage",
+    "ambulance",
+    "owl",
+    "imagination",
+    "investment"
+  ]
+}

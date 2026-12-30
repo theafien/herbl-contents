@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "title": "O último trem",
+  "segments": {
+    "s1": "Marta chega à estação às dez horas.",
+    "s2": "A plataforma está vazia e silenciosa.",
+    "s3": "Só um senhor espera com uma mala azul.",
+    "s4": "— Este é o último trem? — ela pergunta.",
+    "s5": "O homem sorri e olha para o relógio.",
+    "s6": "— O último trem partiu há uma hora."
+  },
+  "vocab": {
+    "suitcase": {
+      "segment": "s3",
+      "start": 28,
+      "end": 32,
+      "term": "mala"
+    },
+    "platform": {
+      "segment": "s2",
+      "start": 2,
+      "end": 12,
+      "term": "plataforma"
+    },
+    "clock": {
+      "segment": "s5",
+      "start": 28,
+      "end": 35,
+      "term": "relógio"
+    }
+  }
+}

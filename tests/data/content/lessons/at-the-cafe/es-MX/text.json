@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-MX",
+  "title": "En el café",
+  "segments": {
+    "s1": "¡Hola, Julia! ¿Puedo sentarme aquí?",
+    "s2": "Claro.",
+    "s3": "El café de aquí es excelente.",
+    "s4": "Entonces quiero uno grande.",
+    "s5": "¿También tienes hambre?",
+    "s6": "Sí, quiero un pedazo de pastel."
+  },
+  "vocab": {
+    "coffee": {
+      "segment": "s3",
+      "start": 3,
+      "end": 7,
+      "term": "café"
+    },
+    "cake": {
+      "segment": "s6",
+      "start": 24,
+      "end": 30,
+      "term": "pastel"
+    }
+  }
+}

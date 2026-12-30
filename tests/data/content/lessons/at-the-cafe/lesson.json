@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "at-the-cafe",
+  "type": "conversation",
+  "level": "A1",
+  "cover": "cover.webp",
+  "speakers": [
+    {
+      "id": "tom",
+      "name": "Tom",
+      "voice": "daniel"
+    },
+    {
+      "id": "julia",
+      "name": "Julia",
+      "voice": "clara"
+    }
+  ],
+  "blocks": [
+    {
+      "speaker": "tom",
+      "segments": [
+        "s1"
+      ]
+    },
+    {
+      "speaker": "julia",
+      "segments": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "speaker": "tom",
+      "segments": [
+        "s4"
+      ]
+    },
+    {
+      "speaker": "julia",
+      "segments": [
+        "s5"
+      ]
+    },
+    {
+      "speaker": "tom",
+      "segments": [
+        "s6"
+      ]
+    }
+  ],
+  "vocab": [
+    "coffee",
+    "cake"
+  ]
+}
